@@ -76,9 +76,9 @@ Most of my work is in the UAE, Saudi Arabia and India.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alenpaul36/alenpaul36/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alenpaul36/alenpaul36/output/snake-light.svg" />
-    <img alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/alenpaul36/alenpaul36/output/snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alenpaul36/alenpaul36/snake/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alenpaul36/alenpaul36/snake/snake-light.svg" />
+    <img alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/alenpaul36/alenpaul36/snake/snake-dark.svg" width="100%" />
   </picture>
 </p>
 
