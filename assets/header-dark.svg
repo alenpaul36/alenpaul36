@@ -4,7 +4,9 @@
   <defs>
     <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#21262d"/></pattern>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1f6feb" stop-opacity="0.18"/><stop offset="1" stop-color="#1f6feb" stop-opacity="0"/></radialGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset="0.85" stop-color="#58a6ff" stop-opacity="0.16"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0.55"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset="0.85" stop-color="#58a6ff" stop-opacity="0.12"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0.4"/></linearGradient>
+    <linearGradient id="beamFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.25" stop-color="#fff" stop-opacity="1"/><stop offset="0.75" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="beamMask" maskUnits="userSpaceOnUse" x="440" y="0" width="300" height="320"><rect x="450" y="0" width="270" height="320" fill="url(#beamFade)"/></mask>
     <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117" stop-opacity="1"/></linearGradient>
     <clipPath id="card"><rect width="900" height="320" rx="12"/></clipPath>
     <clipPath id="stage"><rect x="440" y="0" width="460" height="320"/></clipPath>
@@ -115,9 +117,9 @@
     </circle>
     <text x="720" y="98" class="mono" font-size="13" fill="#c9d1d9">Cloud Security</text>
   </g>
-  <g opacity="0">
+  <g opacity="0" mask="url(#beamMask)">
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.5;0.58;1" dur="5s" begin="2s" repeatCount="indefinite"/>
-    <rect x="470" y="-60" width="230" height="60" fill="url(#beam)">
+    <rect x="450" y="-60" width="270" height="60" fill="url(#beam)">
       <animate attributeName="y" values="-60;-60;290;290" keyTimes="0;0.05;0.55;1" dur="5s" begin="2s" repeatCount="indefinite"/>
     </rect>
   </g>
