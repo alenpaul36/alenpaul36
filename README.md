@@ -37,17 +37,17 @@
 <p><img alt="toolkit" src="./assets/sec-toolkit.svg" width="100%" /></p>
 
 <p align="center">
-  <a href="https://docs.aws.amazon.com/" title="AWS documentation"><img alt="AWS" src="./assets/el-aws.svg" width="88" /></a>
-  <a href="https://learn.microsoft.com/azure/" title="Microsoft Azure documentation"><img alt="Microsoft Azure" src="./assets/el-azure.svg" width="88" /></a>
-  <a href="https://www.openpolicyagent.org/docs/latest/" title="Open Policy Agent documentation"><img alt="Open Policy Agent" src="./assets/el-opa.svg" width="88" /></a>
-  <a href="https://www.kali.org/docs/" title="Kali Linux documentation"><img alt="Kali Linux" src="./assets/el-kali.svg" width="88" /></a>
-  <a href="https://portswigger.net/burp/documentation" title="Burp Suite documentation"><img alt="Burp Suite" src="./assets/el-burp.svg" width="88" /></a>
-  <a href="https://docs.metasploit.com/" title="Metasploit documentation"><img alt="Metasploit" src="./assets/el-metasploit.svg" width="88" /></a>
-  <a href="https://docs.projectdiscovery.io/tools/nuclei/overview" title="Nuclei documentation"><img alt="Nuclei" src="./assets/el-nuclei.svg" width="88" /></a>
-  <a href="https://www.wireshark.org/docs/" title="Wireshark documentation"><img alt="Wireshark" src="./assets/el-wireshark.svg" width="88" /></a>
-  <a href="https://docs.python.org/3/" title="Python documentation"><img alt="Python" src="./assets/el-python.svg" width="88" /></a>
-  <a href="https://www.gnu.org/software/bash/manual/" title="GNU Bash manual"><img alt="GNU Bash" src="./assets/el-bash.svg" width="88" /></a>
-  <a href="https://docs.kernel.org/" title="Linux kernel documentation"><img alt="Linux kernel" src="./assets/el-linux.svg" width="88" /></a>
+  <a href="https://docs.aws.amazon.com/" title="AWS documentation"><img alt="AWS" src="./assets/el-aws.svg" width="70" /></a>
+  <a href="https://learn.microsoft.com/azure/" title="Microsoft Azure documentation"><img alt="Microsoft Azure" src="./assets/el-azure.svg" width="70" /></a>
+  <a href="https://www.openpolicyagent.org/docs/latest/" title="Open Policy Agent documentation"><img alt="Open Policy Agent" src="./assets/el-opa.svg" width="70" /></a>
+  <a href="https://www.kali.org/docs/" title="Kali Linux documentation"><img alt="Kali Linux" src="./assets/el-kali.svg" width="70" /></a>
+  <a href="https://portswigger.net/burp/documentation" title="Burp Suite documentation"><img alt="Burp Suite" src="./assets/el-burp.svg" width="70" /></a>
+  <a href="https://docs.metasploit.com/" title="Metasploit documentation"><img alt="Metasploit" src="./assets/el-metasploit.svg" width="70" /></a>
+  <a href="https://docs.projectdiscovery.io/tools/nuclei/overview" title="Nuclei documentation"><img alt="Nuclei" src="./assets/el-nuclei.svg" width="70" /></a>
+  <a href="https://www.wireshark.org/docs/" title="Wireshark documentation"><img alt="Wireshark" src="./assets/el-wireshark.svg" width="70" /></a>
+  <a href="https://docs.python.org/3/" title="Python documentation"><img alt="Python" src="./assets/el-python.svg" width="70" /></a>
+  <a href="https://www.gnu.org/software/bash/manual/" title="GNU Bash manual"><img alt="GNU Bash" src="./assets/el-bash.svg" width="70" /></a>
+  <a href="https://docs.kernel.org/" title="Linux kernel documentation"><img alt="Linux kernel" src="./assets/el-linux.svg" width="70" /></a>
 </p>
 
 <p><img alt="projects" src="./assets/sec-projects.svg" width="100%" /></p>
