@@ -24,7 +24,7 @@ Most of my work is across the UAE, Saudi Arabia and India.
 
 <table>
   <tr>
-    <td align="center" width="25%"><a href="https://ine.com/security/certifications/ejpt-certification" title="eLearnSecurity Junior Penetration Tester, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/resize=height:240/cmcc3wze0lx3007irps13e6k3" height="110" alt="eJPT badge, INE" /></a></td>
+    <td align="center" width="25%"><a href="https://ine.com/security/certifications/ejpt-certification" title="eLearnSecurity Junior Penetration Tester, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/cmcc3wze0lx3007irps13e6k3" height="110" alt="eJPT badge, INE" /></a></td>
     <td align="center" width="25%"><a href="https://ine.com/certifications/cloud/icca-certification" title="INE Certified Cloud Associate, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/resize=height:240/cmrnoonea67zb06ir89351k2q" height="110" alt="ICCA badge, INE" /></a></td>
     <td align="center" width="25%"><a href="https://www.isc2.org/certifications/cc" title="Certified in Cybersecurity, ISC2"><img src="https://images.credly.com/images/2030e43f-8003-4d4b-9630-847add403c87/image.png" height="110" alt="CC badge, ISC2" /></a></td>
     <td align="center" width="25%"><a href="https://aviatrix.com/ace" title="Multicloud Network Associate, Aviatrix"><img src="https://images.credly.com/images/e3c001fd-161d-433a-a7a4-049556d6112d/blob" height="110" alt="ACE Associate badge, Aviatrix" /></a></td>
