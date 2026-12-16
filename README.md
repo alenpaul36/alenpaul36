@@ -11,7 +11,7 @@
 
 ## ~/about
 
-I work where hands-on security meets assurance. I break into cloud, network and AI systems the way an attacker would,
+I work where hands-on security meets assurance. I test cloud, network and AI systems the way an attacker would,
 then turn what I find into controls, evidence and risk that a board can act on.
 Most of my work is across the UAE, Saudi Arabia and India.
 
@@ -24,8 +24,8 @@ Most of my work is across the UAE, Saudi Arabia and India.
 
 <table>
   <tr>
-    <td align="center" width="25%"><a href="https://ine.com/security/certifications/ejpt-certification" title="eLearnSecurity Junior Penetration Tester, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/cmcc3wze0lx3007irps13e6k3" height="110" alt="eJPT badge, INE" /></a></td>
-    <td align="center" width="25%"><a href="https://ine.com/certifications/cloud/icca-certification" title="INE Certified Cloud Associate, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/cmrnoonea67zb06ir89351k2q" height="110" alt="ICCA badge, INE" /></a></td>
+    <td align="center" width="25%"><a href="https://ine.com/security/certifications/ejpt-certification" title="eLearnSecurity Junior Penetration Tester, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/resize=height:240/cmcc3wze0lx3007irps13e6k3" height="110" alt="eJPT badge, INE" /></a></td>
+    <td align="center" width="25%"><a href="https://ine.com/certifications/cloud/icca-certification" title="INE Certified Cloud Associate, INE"><img src="https://us-east-1.graphassets.com/AwCYQkwjSUCbfkm08Ct1Mz/resize=height:240/cmrnoonea67zb06ir89351k2q" height="110" alt="ICCA badge, INE" /></a></td>
     <td align="center" width="25%"><a href="https://www.isc2.org/certifications/cc" title="Certified in Cybersecurity, ISC2"><img src="https://images.credly.com/images/2030e43f-8003-4d4b-9630-847add403c87/image.png" height="110" alt="CC badge, ISC2" /></a></td>
     <td align="center" width="25%"><a href="https://aviatrix.com/ace" title="Multicloud Network Associate, Aviatrix"><img src="https://images.credly.com/images/e3c001fd-161d-433a-a7a4-049556d6112d/blob" height="110" alt="ACE Associate badge, Aviatrix" /></a></td>
   </tr>
@@ -56,23 +56,23 @@ A periodic table of what I work with. Each element opens that tool's documentati
 
 <p>
   <b>Cloud and policy</b><br />
-  <a href="https://docs.aws.amazon.com/" title="AWS documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-aws-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-aws-light.svg" /><img alt="AWS" src="./assets/el-aws-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://learn.microsoft.com/azure/" title="Microsoft Azure documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-azure-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-azure-light.svg" /><img alt="Microsoft Azure" src="./assets/el-azure-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://www.openpolicyagent.org/docs/latest/" title="Open Policy Agent documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-opa-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-opa-light.svg" /><img alt="Open Policy Agent" src="./assets/el-opa-dark.svg" width="84" /></picture></a>
+  <a href="https://docs.aws.amazon.com/" title="AWS documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-aws-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-aws-light.svg" /><img alt="AWS" src="./assets/el-aws-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://learn.microsoft.com/azure/" title="Microsoft Azure documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-azure-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-azure-light.svg" /><img alt="Microsoft Azure" src="./assets/el-azure-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://www.openpolicyagent.org/docs/latest/" title="Open Policy Agent documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-opa-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-opa-light.svg" /><img alt="Open Policy Agent" src="./assets/el-opa-dark.svg" width="92" /></picture></a>
 </p>
 <p>
   <b>Offensive testing</b><br />
-  <a href="https://www.kali.org/docs/" title="Kali Linux documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-kali-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-kali-light.svg" /><img alt="Kali Linux" src="./assets/el-kali-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://portswigger.net/burp/documentation" title="Burp Suite documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-burp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-burp-light.svg" /><img alt="Burp Suite" src="./assets/el-burp-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://docs.metasploit.com/" title="Metasploit documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-metasploit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-metasploit-light.svg" /><img alt="Metasploit" src="./assets/el-metasploit-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://docs.projectdiscovery.io/tools/nuclei/overview" title="Nuclei documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-nuclei-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-nuclei-light.svg" /><img alt="Nuclei" src="./assets/el-nuclei-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://www.wireshark.org/docs/" title="Wireshark documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-wireshark-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-wireshark-light.svg" /><img alt="Wireshark" src="./assets/el-wireshark-dark.svg" width="84" /></picture></a>
+  <a href="https://www.kali.org/docs/" title="Kali Linux documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-kali-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-kali-light.svg" /><img alt="Kali Linux" src="./assets/el-kali-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://portswigger.net/burp/documentation" title="Burp Suite documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-burp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-burp-light.svg" /><img alt="Burp Suite" src="./assets/el-burp-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://docs.metasploit.com/" title="Metasploit documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-metasploit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-metasploit-light.svg" /><img alt="Metasploit" src="./assets/el-metasploit-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://docs.projectdiscovery.io/tools/nuclei/overview" title="Nuclei documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-nuclei-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-nuclei-light.svg" /><img alt="Nuclei" src="./assets/el-nuclei-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://www.wireshark.org/docs/" title="Wireshark documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-wireshark-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-wireshark-light.svg" /><img alt="Wireshark" src="./assets/el-wireshark-dark.svg" width="92" /></picture></a>
 </p>
 <p>
   <b>Code and systems</b><br />
-  <a href="https://docs.python.org/3/" title="Python documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-python-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-python-light.svg" /><img alt="Python" src="./assets/el-python-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://www.gnu.org/software/bash/manual/" title="GNU Bash manual"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-bash-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-bash-light.svg" /><img alt="GNU Bash" src="./assets/el-bash-dark.svg" width="84" /></picture></a>&nbsp;
-  <a href="https://docs.kernel.org/" title="Linux kernel documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-linux-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-linux-light.svg" /><img alt="Linux kernel" src="./assets/el-linux-dark.svg" width="84" /></picture></a>
+  <a href="https://docs.python.org/3/" title="Python documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-python-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-python-light.svg" /><img alt="Python" src="./assets/el-python-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://www.gnu.org/software/bash/manual/" title="GNU Bash manual"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-bash-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-bash-light.svg" /><img alt="GNU Bash" src="./assets/el-bash-dark.svg" width="92" /></picture></a>&nbsp;
+  <a href="https://docs.kernel.org/" title="Linux kernel documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/el-linux-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/el-linux-light.svg" /><img alt="Linux kernel" src="./assets/el-linux-dark.svg" width="92" /></picture></a>
 </p>
 
 ## ~/projects
